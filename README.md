@@ -121,19 +121,15 @@ nicholacisaacksanga@gmail.com
 
 ## 👥 Referees
 
+*Contact details available on request.*
+
 **MR. HARUNA SUDI**  
 WFM & MIS Manager, ISON Xperiences Limited  
-Phone: +255 764 777 774  
-Email: haruna.sudi@isonxperiences.com
 
 **Mr. JOMBO MKONO**  
 Manager Operation Vodacom at ISON, Dar es Salaam  
-Phone: +255 763 111 948  
-Email: jombo.mkono@vodacom.co.tz
 
 **Ms. EVODIA THOMAS KIWALLE**  
 Prime Minister’s Office, Dodoma  
-Phone: +255 755 456 543  
-Email: evodearkwll@gmail.com
 
 ---
