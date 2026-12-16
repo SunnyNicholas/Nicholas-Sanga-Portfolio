@@ -4,7 +4,7 @@
 
 Dar es Salaam, Tanzania  
 Email: nicholacisaacksanga@gmail.com  
-Phone: +255 746 235 381
+LinkedIn: [nicholaus-sanga](https://www.linkedin.com/in/nicholaus-sanga-283588204/) · Portfolio: [sunnynicholas.github.io](https://sunnynicholas.github.io/)
 
 ---
 
@@ -115,7 +115,7 @@ University of Dar es Salaam (CoICT), 2018–2021
 ## 📞 Contact
 
 nicholacisaacksanga@gmail.com  
-+255 746 235 381
+[LinkedIn](https://www.linkedin.com/in/nicholaus-sanga-283588204/)
 
 ---
 
